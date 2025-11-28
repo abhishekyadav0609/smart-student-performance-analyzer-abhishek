@@ -1,0 +1,5 @@
+Aarav - Avg Marks: 78.33
+Diya - Avg Marks: 87.67
+Kabir - Avg Marks: 45.00
+Rohan - Avg Marks: 58.00
+Sara - Avg Marks: 92.33

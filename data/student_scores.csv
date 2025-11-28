@@ -1,0 +1,16 @@
+Name,Roll_No,Gender,Subject,Marks,Attendance,Semester
+Aarav,101,M,Math,78,85,1
+Aarav,101,M,Science,82,85,1
+Aarav,101,M,English,75,85,1
+Diya,102,F,Math,88,92,1
+Diya,102,F,Science,91,92,1
+Diya,102,F,English,84,92,1
+Rohan,103,M,Math,56,70,1
+Rohan,103,M,Science,60,70,1
+Rohan,103,M,English,58,70,1
+Sara,104,F,Math,93,96,1
+Sara,104,F,Science,89,96,1
+Sara,104,F,English,95,96,1
+Kabir,105,M,Math,40,65,1
+Kabir,105,M,Science,45,65,1
+Kabir,105,M,English,50,65,1
